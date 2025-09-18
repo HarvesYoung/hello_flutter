@@ -20,7 +20,13 @@ class MyHomeStatePage extends State<MyHomePage> {
       "subtitle": '实现底部表单(Bottom Sheet)',
       "avatarIcon": Icons.add,
       "destination": "/bottomSheet"
-    }
+    },
+    {
+      "title": '发送邮件',
+      "subtitle": '自定义发送邮件',
+      "avatarIcon": Icons.add,
+      "destination": "/emailSender"
+    },
   ];
 
   @override
