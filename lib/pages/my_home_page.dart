@@ -27,6 +27,12 @@ class MyHomeStatePage extends State<MyHomePage> {
       "avatarIcon": Icons.add,
       "destination": "/emailSender"
     },
+    {
+      "title": '旋转屏幕',
+      "subtitle": '水平与垂直切换',
+      "avatarIcon": Icons.add,
+      "destination": "/rsceen"
+    },
   ];
 
   @override
