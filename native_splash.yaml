@@ -1,0 +1,41 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+
+  color: "#d4e4ed"
+
+  # Resolution: 1290*1290px
+  # Scaled Resolution: 430*932px
+  # Format: PNG
+#  background_image: "assets/background.png"
+
+  # Resolution: 600*600px
+  # Scaled Resolution: 200*200px
+  # Format: PNG
+#  image: "assets/logo.png"
+
+  # Resolution: 750*750px
+  # Scaled Resolution: 250*250px
+  # Format: PNG
+  # Padding: 100px top & bottom in image
+#  branding: "assets/branding.png"
+
+  # dark mode
+  background_image_dark: "assets/background_dark.png"
+  image_dark: "assets/logo_dark.png"
+  branding_dark: "assets/branding_dark.png"
+
+  # Background Image: Not supported
+  android_12:
+    color: "#d4e4ed"
+
+    # with background: Dimensions: 768px circle inside 1152px square
+    # w/o background: Dimensions: 640px circle inside 960px square
+    # Format: PNG
+    image: "assets/android_logo.png"
+
+    # Resolution: 600*240px
+    # Scaled Resolution: 200*80px
+    # Format: PNG
+    branding: "assets/android_branding.png"

@@ -35,6 +35,8 @@ class MyHomeStatePage extends State<MyHomePage> {
     },
   ];
 
+  // todo flutter_native_splash
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
